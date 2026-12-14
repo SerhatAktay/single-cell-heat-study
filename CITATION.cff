@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "K562 heat shock: single-cell RNA-seq analysis (short and long reads)"
+type: software
+authors:
+  - family-names: Aktay-Kiselman
+    given-names: Serhat
+    affiliation: "KTH Royal Institute of Technology, Department of Gene Technology, Science for Life Laboratory"
+license: MIT
+repository-code: "https://github.com/SerhatAktay/single-cell-heat-study"
